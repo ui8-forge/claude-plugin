@@ -6,7 +6,7 @@ Forge is an AI design and prototyping tool for creating interactive websites, ap
 
 Create a landing page, prototype an app screen, or build an animated hero or shader background with working interactions. Compare design directions side by side, tune them with adjustable controls, and save reusable skills and brand files for a consistent look. Publish any project to its own link for review, gather comments and proposed edits from your team, and resolve them in one place.
 
-Forge supports designers, product managers, founders, marketers, developers and teams building a consistent design system. Keep related work together in collections and team workspaces, and remix collections others share. In a coding environment with file access, bring Forge projects into your app as React components adapted to its code, or create and edit projects to keep refining them.
+Forge supports designers, product managers, founders, marketers, developers and teams building a consistent design system. Keep related work together in collections and team workspaces, and remix collections others share. In a coding environment with file access, bring Forge projects into your app as components adapted to its code, or create and edit projects to keep refining them.
 
 This plugin brings Forge into Claude and Claude Code. It connects to the Forge server at `https://forge.ui8.ai/mcp` and adds a skill that teaches Claude how to use your projects well.
 
